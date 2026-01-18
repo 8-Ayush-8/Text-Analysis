@@ -93,11 +93,6 @@ def main():
         st.write("""
         This NLP Application was developed by Mohammadreza Mohammadi, a passionate software developer and data scientist.
                 With a strong background in Natural Language Processing and data visualization.
-        - **LinkedIn:** [LinkedIn Profile](https://www.linkedin.com/in/mohammadreza-mohammadi-24a3a61b3/)
-        - **GitHub:** [GitHub Profile](https://github.com/mohammadreza-mohammadi94)
-        - **Email:** mr.mhmdi93@gmail.com
-
-        For any inquiries or collaboration opportunities, feel free to connect through the above channels.
         """)
 
 
