@@ -91,7 +91,7 @@ def main():
         st.subheader("About the Developer")
 
         st.write("""
-        This NLP Application was developed by Mohammadreza Mohammadi, a passionate software developer and data scientist.
+        This NLP Application was developed by Ayush Patel , a passionate software developer and data scientist.
                 With a strong background in Natural Language Processing and data visualization.
         """)
 
